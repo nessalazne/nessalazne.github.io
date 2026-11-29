@@ -174,6 +174,14 @@ permalink: /get/
 
 <script>
 var GUIDES = {
+  "footage": [
+    {
+      title: "Free Reel Effects for Claude Code",
+      desc: "How to install my 25 free reel effects, add them to a video you already have, and fix the usual problems.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=footage",
+      post: "https://blog.digicuratoragency.com/edit-videos-with-claude-code-fx-studio/"
+    }
+  ],
   "rerun": [
     {
       title: "The Trial Reel Rerun Guide",
