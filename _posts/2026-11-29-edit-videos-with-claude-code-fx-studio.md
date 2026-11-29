@@ -37,7 +37,7 @@ Claude Code, the coding agent from Anthropic, edits a video by running a prompt 
 
 That is why the clips you see online look like magic and feel hard to copy. The person posting already has a list of named effects and a prompt that calls them. Once you have the same two things, the edit is a paste and a drag.
 
-Two parts of my setup do that job. FX Studio has 160+ styles and a Style Guide for choosing them. The free version is a set of 25 of those effects that I put on GitHub.
+Two parts of my setup do that job. FX Studio has 190+ styles and a Style Guide for choosing them. The free version is a set of 25 of those effects that I put on GitHub.
 
 ## How Do You Edit Videos With Claude Code, Step by Step?
 
@@ -78,7 +78,7 @@ Here is how the free set compares with the full studio, as of November 2026:
 
 | | 25 free effects | FX Studio |
 |---|---|---|
-| Effects | 25 | 160+ styles |
+| Effects | 25 | 190+ styles |
 | How you pick | Type `/reel-fx` and the effect name | Tap Add in the Style Guide, then Copy prompt |
 | Captions | Only `giant-captions` adds them | Caption styles you pick in the Style Guide |
 | Your audio | Stays exactly as it was | Claude cuts the pauses |
@@ -106,7 +106,7 @@ On your own computer. With the free effects, Claude checks a few still frames fi
 
 ### How many effects are free?
 
-25 effects are free on GitHub as of November 2026. The full FX Studio has 160+ styles.
+25 effects are free on GitHub as of November 2026. The full FX Studio has 190+ styles.
 
 ## The Short Version
 
@@ -142,7 +142,7 @@ If you would rather skip the editing step, Content Engine lets you paste any lin
     {
       "@type": "Question",
       "name": "How many effects are free?",
-      "acceptedAnswer": { "@type": "Answer", "text": "25 effects are free on GitHub as of November 2026. The full FX Studio has 160+ styles." }
+      "acceptedAnswer": { "@type": "Answer", "text": "25 effects are free on GitHub as of November 2026. The full FX Studio has 190+ styles." }
     }
   ]
 }
