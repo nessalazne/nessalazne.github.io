@@ -174,6 +174,14 @@ permalink: /get/
 
 <script>
 var GUIDES = {
+  "toolkit": [
+    {
+      title: "5 Free Claude Code Plugins, Explained",
+      desc: "What each of the five plugins from the video does, the exact install command, and the first thing to try with it.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=toolkit",
+      post: "https://blog.digicuratoragency.com/free-claude-code-plugins-github-ponytail-unslop/"
+    }
+  ],
   "footage": [
     {
       title: "Free Reel Effects for Claude Code",
