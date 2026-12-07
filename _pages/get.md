@@ -178,7 +178,8 @@ var GUIDES = {
     {
       title: "12 Free Claude Skills for 3D Scenes",
       desc: "All 12 skill links I used to build animated 3D scenes on my laptop, with setup steps for three of them and the prompts I start with.",
-      url: "https://hub.digicuratoragency.com/freebie?kw=scenes"
+      url: "https://hub.digicuratoragency.com/freebie?kw=scenes",
+      post: "https://blog.digicuratoragency.com/12-free-claude-skills-3d-animation/"
     }
   ],
   "leads": [
