@@ -174,6 +174,14 @@ permalink: /get/
 
 <script>
 var GUIDES = {
+  "leads": [
+    {
+      title: "The Sellbird Setup Guide",
+      desc: "Install Sellbird, train it on your offer and run your first cold email campaign on your Claude plan, with every email waiting for your OK.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=leads",
+      post: "https://blog.digicuratoragency.com/sellbird-free-claude-agent-lead-generation/"
+    }
+  ],
   "toolkit": [
     {
       title: "5 Free Claude Code Plugins, Explained",
