@@ -174,6 +174,14 @@ permalink: /get/
 
 <script>
 var GUIDES = {
+  "layers": [
+    {
+      title: "Nano Banana 3 Layered Editing Guide",
+      desc: "Copy-paste prompts and setup steps for editing one object or one layer at a time with Google's Nano Banana 3.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=layers",
+      post: "https://blog.digicuratoragency.com/nano-banana-3-layered-image-editing/"
+    }
+  ],
   "scenes": [
     {
       title: "12 Free Claude Skills for 3D Scenes",
