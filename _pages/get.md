@@ -174,6 +174,14 @@ permalink: /get/
 
 <script>
 var GUIDES = {
+  "finder": [
+    {
+      title: "The Find Skills Install Guide",
+      desc: "Install the free Claude skill that searches the skills directory for your task, vets the results and installs the best match.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=finder",
+      post: "https://blog.digicuratoragency.com/find-skills-claude-skill-700000-skills/"
+    }
+  ],
   "layers": [
     {
       title: "Nano Banana 3 Layered Editing Guide",
