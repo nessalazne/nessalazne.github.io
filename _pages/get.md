@@ -174,6 +174,14 @@ permalink: /get/
 
 <script>
 var GUIDES = {
+  "replicate": [
+    {
+      title: "The 3D Style Replicator Guide",
+      desc: "The two prompts I use to copy a viral 3D video style in Antigravity on a free Gemini model, plus the setup and the fixes.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=replicate",
+      post: "https://blog.digicuratoragency.com/viral-3d-videos-free-ai-no-blender/"
+    }
+  ],
   "finder": [
     {
       title: "The Find Skills Install Guide",
