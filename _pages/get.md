@@ -174,6 +174,14 @@ permalink: /get/
 
 <script>
 var GUIDES = {
+  "tokens": [
+    {
+      title: "The fastsh Setup Guide for Claude Code",
+      desc: "How to install fastsh on Windows, connect it to Claude Code, Codex or Antigravity, and get your agent batching commands so it spends fewer tokens.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=tokens",
+      post: "https://blog.digicuratoragency.com/fastsh-cut-claude-code-token-usage/"
+    }
+  ],
   "replicate": [
     {
       title: "The 3D Style Replicator Guide",
