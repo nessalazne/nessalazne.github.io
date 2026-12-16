@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Claude Video Editing Stack: 5 Tools That Run It"
-description: "The Claude video editing stack is five tools: HyperFrames or Remotion, Whisper, Clack, Demucs and Blender. What each one does and how to set it up."
+description: "The Claude video editing stack is five tools: HyperFrames or Remotion, Whisper, CLAP, Demucs and Blender. What each one does and how to set it up."
 author: ness
 categories: [Claude Code, AI Automation]
 tags: [claude video editing, claude code, whisper, blender, content automation]
@@ -9,7 +9,7 @@ image: assets/images/claude-video-editing-stack-header.jpg
 featured: false
 ---
 
-A Claude-powered video editing system runs on five pieces: HyperFrames or Remotion to hold the project, Whisper to transcribe the audio and time the subtitles, Clack to tell Claude what each sound is, Demucs to separate music from effects, and Blender to build 3D assets for free. Claude Code sits on top and drives all five from the terminal. Everybody says Claude edits their videos, and almost nobody names the tools, so here is the whole stack and what each part is actually for.
+A Claude-powered video editing system runs on five pieces: HyperFrames or Remotion to hold the project, Whisper to transcribe the audio and time the subtitles, CLAP to tell Claude what each sound is, Demucs to separate music from effects, and Blender to build 3D assets for free. Claude Code sits on top and drives all five from the terminal. Everybody says Claude edits their videos, and almost nobody names the tools, so here is the whole stack and what each part is actually for.
 
 ---
 
@@ -41,7 +41,7 @@ The catch is that an agent writing code cannot see or hear the footage. So each 
 |------|----------------------|
 | HyperFrames or Remotion | A project to write into, and a renderer |
 | Whisper | Every spoken word, with timings |
-| Clack | A label for each sound in the audio |
+| CLAP | A label for each sound in the audio |
 | Demucs | Music and effects as separate stems |
 | Blender | 3D objects it can build itself |
 
@@ -55,12 +55,12 @@ Remotion is the React one, and it has been around long enough that plenty of [fr
 
 Choose one and stay there. Half the pain people report with AI video comes from switching frameworks mid-project and asking Claude to port scenes across.
 
-## What Handles Audio: Whisper, Clack and Demucs
+## What Handles Audio: Whisper, CLAP and Demucs
 
 Audio is where Claude is blindest, and it takes three tools to fix that. Install Whisper first, then add the other two only if sound design matters to your edits.
 
 1. **Whisper** transcribes the audio and returns word-level timings. That is what makes subtitles land on the right frame instead of drifting half a second behind the voice. Without it, Claude is guessing where words fall.
-2. **Clack** identifies what each sound in a clip is. A door, a footstep, a room tone. Claude can then reference sounds by name rather than by timestamp, which is the difference between "duck the music at 00:12" and "duck the music under the door slam".
+2. **[CLAP](https://github.com/LAION-AI/CLAP)** identifies what each sound in a clip is. A door, a footstep, a room tone. Claude can then reference sounds by name rather than by timestamp, which is the difference between "duck the music at 00:12" and "duck the music under the door slam".
 3. **Demucs** separates one mixed audio file into stems, so music comes apart from effects. Once they are separate files, Claude can lower the music under dialogue, replace the track entirely, or keep the effects and drop the music.
 
 Most people stop at Whisper and get captions working, which is fine for talking head clips. The last two matter once you are cutting anything with a soundtrack.
@@ -79,7 +79,7 @@ Install the tools, then give Claude one skill file that tells it how to use them
 
 1. Install your framework. HyperFrames or Remotion, not both.
 2. Install Whisper, then test it on one clip before anything else.
-3. Add Clack and Demucs if your edits involve music or sound effects.
+3. Add CLAP and Demucs if your edits involve music or sound effects.
 4. Install Blender and confirm Claude can run a Python script against it.
 5. Write a skill file naming each tool, what it is for, and the exact commands.
 
@@ -89,7 +89,7 @@ That last step is the one that makes it run without you. Claude Code does not in
 
 ### Do I need all five tools to start?
 
-No. Start with a framework and Whisper, which gets you a renderable project and accurate captions. Clack, Demucs and Blender each solve a specific problem, so add them when you hit that problem.
+No. Start with a framework and Whisper, which gets you a renderable project and accurate captions. CLAP, Demucs and Blender each solve a specific problem, so add them when you hit that problem.
 
 ### HyperFrames or Remotion, which should I pick?
 
@@ -109,7 +109,7 @@ Whisper returns word-level timings, which is what captions need to land on the c
 
 ## Put It Together
 
-The Claude video editing stack is five installs and one skill file: HyperFrames or Remotion for the project, Whisper for words, Clack and Demucs for sound, Blender for 3D. Hand that to Claude Code and the editing runs while you do something else. Grab the free guide above for the install commands, or if you want the full system and the builds behind it, [Join the Vibe Coding Build →](https://hub.digicuratoragency.com/about)
+The Claude video editing stack is five installs and one skill file: HyperFrames or Remotion for the project, Whisper for words, CLAP and Demucs for sound, Blender for 3D. Hand that to Claude Code and the editing runs while you do something else. Grab the free guide above for the install commands, or if you want the full system and the builds behind it, [Join the Vibe Coding Build →](https://hub.digicuratoragency.com/about)
 
 <script type="application/ld+json">
 {
@@ -119,7 +119,7 @@ The Claude video editing stack is five installs and one skill file: HyperFrames 
     {
       "@type": "Question",
       "name": "Do I need all five tools to start?",
-      "acceptedAnswer": { "@type": "Answer", "text": "No. Start with a framework and Whisper, which gets you a renderable project and accurate captions. Clack, Demucs and Blender each solve a specific problem, so add them when you hit that problem." }
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Start with a framework and Whisper, which gets you a renderable project and accurate captions. CLAP, Demucs and Blender each solve a specific problem, so add them when you hit that problem." }
     },
     {
       "@type": "Question",
