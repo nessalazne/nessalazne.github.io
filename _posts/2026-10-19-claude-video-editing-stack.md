@@ -17,7 +17,7 @@ A Claude-powered video editing system runs on five pieces: HyperFrames or Remoti
 
 The free guide walks through installing every tool in the stack, where the skill folder goes in Claude Code and Codex, and the exact commands I run on a new edit.
 
-**[Get the free Claude Video Editing Stack guide →](https://hub.digicuratoragency.com/freebie?kw=edit)**
+**[Get the free Claude Video Editing Stack guide →](https://hub.digicuratoragency.com/freebie?kw=whisper)**
 
 ---
 
