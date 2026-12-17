@@ -765,6 +765,14 @@ var GUIDES = {
       post: "https://blog.digicuratoragency.com/ai-app-design-conversion-system/"
     }
   ],
+  "recycle": [
+    {
+      title: "Free Claude Skills for Your Content: Setup Guide",
+      desc: "Install my free Claude skills for Reel scripts, carousels, captions, profile and comment replies, and turn one video into a week of posts.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=recycle",
+      post: "https://blog.digicuratoragency.com/5-claude-skills-social-media-content-team/"
+    }
+  ],
   "repurpose": [
     {
       title: "The Repurpose System Playbook",
@@ -984,8 +992,8 @@ var GUIDES = {
       post: "https://blog.digicuratoragency.com/claude-behavior-file-fixes-coding-habits/"
     },
     {
-      title: "5 Free Claude Skills Content Team Install Guide",
-      desc: "The exact 5 free Claude Skills that write and render Reels, carousels, captions, bios, and comment replies, plus how to wire them into GrowthOS for full auto-publishing.",
+      title: "Free Claude Skills for Your Content: Setup Guide",
+      desc: "Install my free Claude skills for Reel scripts, carousels, captions, profile and comment replies, and turn one video into a week of posts.",
       url: "https://hub.digicuratoragency.com/freebie?kw=claude",
       post: "https://blog.digicuratoragency.com/5-claude-skills-social-media-content-team/"
     },
