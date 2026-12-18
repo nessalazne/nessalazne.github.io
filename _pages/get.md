@@ -174,6 +174,13 @@ permalink: /get/
 
 <script>
 var GUIDES = {
+  "courses": [
+    {
+      title: "AI Courses Starter Guide",
+      desc: "The three free AI academies from Anthropic, OpenAI and xAI, the order to take them in, and the prompts I use to make each lesson stick.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=courses"
+    }
+  ],
   "tokens": [
     {
       title: "The fastsh Setup Guide for Claude Code",
