@@ -174,6 +174,13 @@ permalink: /get/
 
 <script>
 var GUIDES = {
+  "cancel": [
+    {
+      title: "Replica Setup Guide: Rebuild the App You Pay For",
+      desc: "How to install the 11 free Replica skills for Claude and rebuild an app you pay for every month, from recon to deploy.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=cancel"
+    }
+  ],
   "courses": [
     {
       title: "AI Courses Starter Guide",
