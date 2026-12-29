@@ -174,6 +174,14 @@ permalink: /get/
 
 <script>
 var GUIDES = {
+  "2027": [
+    {
+      title: "Your 2027 Profile Video in Google Flow",
+      desc: "Every prompt from my video, in order, with the settings and what each step costs.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=2027",
+      post: "https://blog.digicuratoragency.com/google-flow-2027-profile-video/"
+    }
+  ],
   "cancel": [
     {
       title: "Replica Setup Guide: Rebuild the App You Pay For",
