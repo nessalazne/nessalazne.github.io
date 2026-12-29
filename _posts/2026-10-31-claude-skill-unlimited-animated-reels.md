@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Claude Skill for Animated Reels: Zero Video Credits"
-description: "One Claude skill writes a full animated reel in code from a single idea. See how I posted 60 reels in 4 weeks and earned over 1 million views."
+description: "One Claude skill writes a full animated reel in code from a single idea, so there are no video credits to spend. See how it works and how to start."
 author: ness
 categories: [Claude Code, AI Automation]
 tags: [claude skill, animated reels, claymation, ai video, content creation]
@@ -9,7 +9,7 @@ image: assets/images/claude-skill-unlimited-animated-reels-header.jpg
 featured: false
 ---
 
-A Claude skill can build a complete animated reel from one idea by writing the animation, the timing and the sound effects as code, so there are no video credits to spend. I used one to post 60 reels in 4 weeks, which brought over 1 million views and more than 15,000 new followers across my social platforms, all from one Claude subscription.
+A Claude skill can build a complete animated reel from one idea by writing the animation, the timing and the sound effects as code, so there are no video credits to spend. It all runs on the Claude subscription you already have.
 
 ---
 
@@ -59,14 +59,9 @@ The skill can make any style your brand needs, because the style is part of the 
 
 The reel in this post uses a claymation look. Every piece is a lump of clay that pops onto the set, and the labels are pressed into the clay like letters.
 
-## What Did 60 Reels in 4 Weeks Look Like?
+## What Does Each Reel Cost?
 
-Sixty reels in 4 weeks works out to about two reels a day, and each one started from a single idea. As of October 2026, the result was:
-
-- **60** reels posted in 4 weeks
-- **1 million+** views
-- **15,000+** new followers across all my social platforms
-- **1** Claude subscription behind all of it
+Each reel costs nothing beyond the Claude plan you already have. There is no video model, so there is no clip to pay for. A new look is one changed style line, such as claymation one day and chalkboard the next, and the timing stays the same.
 
 If you want to see how other creators are setting up video styles in Claude, read [5 Claude skills for AI video styles](https://blog.digicuratoragency.com/5-claude-skills-ai-video-styles/). For the editing side, [Claude Code video editing in one sentence](https://blog.digicuratoragency.com/claude-code-video-editing-one-sentence/) covers cutting and captions, and [3 free tools for Claude sound effects](https://blog.digicuratoragency.com/claude-sound-effects-3-free-tools/) covers the audio.
 
