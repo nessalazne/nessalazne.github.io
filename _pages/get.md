@@ -178,7 +178,8 @@ var GUIDES = {
     {
       title: "The Gemini Animated Video Guide",
       desc: "The four steps from the video: where to tap, the three free GitHub skills and how to add them, and the prompts to copy.",
-      url: "https://hub.digicuratoragency.com/freebie?kw=gemini"
+      url: "https://hub.digicuratoragency.com/freebie?kw=gemini",
+      post: "https://blog.digicuratoragency.com/make-animated-videos-free-gemini/"
     }
   ],
   "2027": [
