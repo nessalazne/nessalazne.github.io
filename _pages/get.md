@@ -174,6 +174,13 @@ permalink: /get/
 
 <script>
 var GUIDES = {
+  "gemini": [
+    {
+      title: "The Gemini Animated Video Guide",
+      desc: "The four steps from the video: where to tap, the three free GitHub skills and how to add them, and the prompts to copy.",
+      url: "https://hub.digicuratoragency.com/freebie?kw=gemini"
+    }
+  ],
   "2027": [
     {
       title: "Your 2027 Profile Video in Google Flow",
